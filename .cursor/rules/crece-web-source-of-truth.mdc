@@ -1,0 +1,17 @@
+---
+description: Usar la app web Crece+ como fuente de verdad para lógica e interfaz
+alwaysApply: true
+---
+
+# Fuente de verdad: app web Crece+
+
+La **app web** en `/Users/juanjosegilarbelaez/crece-mas` es la referencia única para:
+
+- **Lógica**: hooks (`useVentas`, `useEgresos`, `useProductos`, etc.), cálculos (ventas, egresos, utilidad, estadísticas), integración con Supabase y formato de datos. Replicar la misma lógica en Android (repositories, ViewModels, utilidades).
+- **Interfaz**: estructura de pantallas, componentes, layout y **estilos CSS** (`DashboardHome.css`, `Caja.css`, etc.). Los colores, gradientes, bordes, sombras y espaciados de la web deben replicarse en Compose (Theme, `Color`, `Brush`, `Modifier`).
+
+Al implementar o corregir algo en la app Android:
+
+1. Revisar primero la implementación equivalente en la web (páginas, hooks, CSS).
+2. Alinear comportamiento y datos con la web (mismas tablas, filtros, fórmulas).
+3. Alinear look & feel con la web (misma jerarquía visual, paleta y componentes).

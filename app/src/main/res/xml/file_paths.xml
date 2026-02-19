@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<paths>
+    <cache-path name="cache" path="." />
+    <cache-path name="recibos_cache" path="recibos/" />
+    <external-files-path name="recibos_docs" path="Documents/Recibos/" />
+    <external-files-path name="downloads" path="Download/updates/" />
+</paths>

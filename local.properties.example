@@ -1,0 +1,12 @@
+# Copia este archivo como local.properties y ajusta los valores.
+# local.properties está en .gitignore; no se sube al repo.
+
+sdk.dir=/Users/TU_USUARIO/Library/Android/sdk
+
+# Supabase: mismo proyecto que la app web (crece-mas) para ver los mismos datos.
+# Usa REACT_APP_SUPABASE_URL y REACT_APP_SUPABASE_ANON_KEY del .env de la web.
+# supabase.url=https://tu-proyecto.supabase.co
+# supabase.anonKey=eyJhbGci...
+
+# Auth: en el Dashboard de Supabase → Authentication → URL Configuration, añade
+# la redirect URL: crece://auth (para recuperar contraseña / OTP).
